@@ -42,3 +42,11 @@
 **[Operation and Packet Status](https://github.com/chandrawi/LoRaRF-Python/wiki/Operation-and-Packet-Status)**
 
 **[Examples](https://github.com/chandrawi/LoRaRF-Python/wiki/Examples)**
+
+**[Advance Topics](https://github.com/chandrawi/LoRaRF-Python/wiki/Advance-Topics)**
+
+* [Implicit Header Mode](https://github.com/chandrawi/LoRaRF-Python/wiki/Advance-Topics#implicit-header-mode)
+* [Synchronize Word Compatibility](https://github.com/chandrawi/LoRaRF-Python/wiki/Advance-Topics#synchronize-word-compatibility)
+* [Invert IQ Operation](https://github.com/chandrawi/LoRaRF-Python/wiki/Advance-Topics#invert-iQ-operation)
+
+**[Contributing](https://github.com/chandrawi/LoRaRF-Python/wiki/Contributing)**

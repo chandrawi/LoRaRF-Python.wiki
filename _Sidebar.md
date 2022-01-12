@@ -25,4 +25,20 @@
 
 **[Transmit Operation](https://github.com/chandrawi/LoRaRF-Python/wiki/Transmit-Operation)**
 
+* [Structured Transmit Data](https://github.com/chandrawi/LoRaRF-Python/wiki/Transmit-Operation#structured-transmit-data)
+* [Transmit With Timeout](https://github.com/chandrawi/LoRaRF-Python/wiki/Transmit-Operation#transmit-with-timeout)
+* [Using Interrupt](https://github.com/chandrawi/LoRaRF-Python/wiki/Transmit-Operation#using-interrupt)
+* [Transmit Callback](https://github.com/chandrawi/LoRaRF-Python/wiki/Transmit-Operation#transmit-callback)
+
 **[Receive Operation](https://github.com/chandrawi/LoRaRF-Python/wiki/Receive-Operation)**
+
+* [Structured Receive Data](https://github.com/chandrawi/LoRaRF-Python/wiki/Receive-Operation#structured-receive-data)
+* [Receive With Timeout](https://github.com/chandrawi/LoRaRF-Python/wiki/Receive-Operation#receive-with-timeout)
+* [Receive Continuous Mode](https://github.com/chandrawi/LoRaRF-Python/wiki/Receive-Operation#receive-continuous-mode)
+* [Listen Mode](https://github.com/chandrawi/LoRaRF-Python/wiki/Receive-Operation#listen-mode)
+* [Using Interrupt](https://github.com/chandrawi/LoRaRF-Python/wiki/Receive-Operation#using-interrupt)
+* [Receive Callback](https://github.com/chandrawi/LoRaRF-Python/wiki/Receive-Operation#receive-callback)
+
+**[Operation and Packet Status](https://github.com/chandrawi/LoRaRF-Python/wiki/Operation-and-Packet-Status)**
+
+**[Examples](https://github.com/chandrawi/LoRaRF-Python/wiki/Examples)**
